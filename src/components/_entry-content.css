@@ -1,0 +1,215 @@
+/* Entry content styles file */
+/* This file defines styles for all HTML elements inside the entry-content class */
+/* Includes headings (h1-h6), lists (ul, ol), and more */
+/* Also defines styles for the Classic Editor content area */
+/* 
+ * Uses grouped selectors so both frontend (.entry-content) and backend editor
+ * (body#tinymce, body.mce-content-body) share the same style definitions
+ * to avoid duplicated maintenance
+ */
+
+/* Use Tailwind components layer */
+@layer components {
+  /* ============================================
+     Container styles
+     ============================================ */
+  
+  /* Frontend content area and backend editor container styles */
+  .entry-content,
+  body#tinymce,
+  body.mce-content-body {
+    @apply text-base leading-relaxed break-all;
+  }
+
+  body#tinymce,
+  body.mce-content-body {
+    @apply !p-4;
+  }
+
+  /* ============================================
+     Heading styles (h1 ~ h6)
+     ============================================ */
+  
+  /* Level 1 heading (h1) */
+  .entry-content h1,
+  body#tinymce h1,
+  body.mce-content-body h1 {
+    @apply text-3xl md:text-4xl font-bold text-gray-900 mt-8 mb-4 leading-tight;
+  }
+
+  /* Level 2 heading (h2) */
+  .entry-content h2,
+  body#tinymce h2,
+  body.mce-content-body h2 {
+    @apply text-2xl md:text-3xl font-bold text-gray-900 mt-6 mb-3 leading-tight;
+  }
+
+  /* Level 3 heading (h3) */
+  .entry-content h3,
+  body#tinymce h3,
+  body.mce-content-body h3 {
+    @apply text-xl md:text-2xl font-semibold text-gray-800 mt-5 mb-3 leading-tight;
+  }
+
+  /* Level 4 heading (h4) */
+  .entry-content h4,
+  body#tinymce h4,
+  body.mce-content-body h4 {
+    @apply text-lg md:text-xl font-semibold text-gray-800 mt-4 mb-2 leading-tight;
+  }
+
+  /* Level 5 heading (h5) */
+  .entry-content h5,
+  body#tinymce h5,
+  body.mce-content-body h5 {
+    @apply text-base md:text-lg font-medium text-gray-700 mt-4 mb-2 leading-tight;
+  }
+
+  /* Level 6 heading (h6) */
+  .entry-content h6,
+  body#tinymce h6,
+  body.mce-content-body h6 {
+    @apply text-sm md:text-base font-medium text-gray-700 mt-3 mb-2 leading-tight;
+  }
+
+  /* ============================================
+     Unordered list styles (ul)
+     ============================================ */
+  
+  /* Unordered list container */
+  .entry-content ul,
+  body#tinymce ul,
+  body.mce-content-body ul {
+    @apply list-disc list-outside ml-6 mb-4 space-y-2;
+  }
+
+  /* Unordered list items */
+  .entry-content ul li,
+  body#tinymce ul li,
+  body.mce-content-body ul li {
+    @apply text-gray-700 leading-relaxed;
+  }
+
+  /* Nested unordered lists (lists inside lists) */
+  .entry-content ul ul,
+  body#tinymce ul ul,
+  body.mce-content-body ul ul {
+    @apply list-disc ml-6 mt-2 mb-0;
+  }
+
+  /* Third-level nested unordered lists */
+  .entry-content ul ul ul,
+  body#tinymce ul ul ul,
+  body.mce-content-body ul ul ul {
+    @apply list-disc ml-6 mt-2 mb-0;
+  }
+
+  /* ============================================
+     Ordered list styles (ol)
+     ============================================ */
+  
+  /* Ordered list container */
+  .entry-content ol,
+  body#tinymce ol,
+  body.mce-content-body ol {
+    @apply list-decimal list-outside ml-6 mb-4 space-y-2;
+  }
+
+  /* Ordered list items */
+  .entry-content ol li,
+  body#tinymce ol li,
+  body.mce-content-body ol li {
+    @apply text-gray-700 leading-relaxed;
+  }
+
+  /* Nested ordered lists (lists inside lists) */
+  .entry-content ol ol,
+  body#tinymce ol ol,
+  body.mce-content-body ol ol {
+    @apply list-decimal ml-6 mt-2 mb-0;
+  }
+
+  /* Third-level nested ordered lists */
+  .entry-content ol ol ol,
+  body#tinymce ol ol ol,
+  body.mce-content-body ol ol ol {
+    @apply list-decimal ml-6 mt-2 mb-0;
+  }
+
+  /* Mixed lists (ol inside ul, or ul inside ol) */
+  .entry-content ul ol,
+  .entry-content ol ul,
+  body#tinymce ul ol,
+  body#tinymce ol ul,
+  body.mce-content-body ul ol,
+  body.mce-content-body ol ul {
+    @apply ml-6 mt-2 mb-0;
+  }
+
+  /* ============================================
+     Other common element styles
+     ============================================ */
+
+  /* Image styles */
+  .entry-content img,
+  body#tinymce img,
+  body.mce-content-body img {
+    /* @apply ; */
+  }
+  
+  /* Paragraph styles */
+  .entry-content p,
+  body#tinymce p,
+  body.mce-content-body p {
+    @apply mb-4 text-gray-700 leading-relaxed;
+  }
+
+  /* Link styles */
+  .entry-content a,
+  body#tinymce a,
+  body.mce-content-body a {
+    @apply text-primary-600 hover:text-primary-700 underline;
+  }
+
+  /* Bold text */
+  .entry-content strong,
+  body#tinymce strong,
+  body.mce-content-body strong {
+    @apply font-bold text-gray-900;
+  }
+
+  /* Italic text */
+  .entry-content em,
+  body#tinymce em,
+  body.mce-content-body em {
+    @apply italic;
+  }
+
+  /* Blockquote styles */
+  .entry-content blockquote,
+  body#tinymce blockquote,
+  body.mce-content-body blockquote {
+    @apply border-l-4 border-primary-500 pl-4 py-2 my-4 italic text-gray-600;
+  }
+
+  /* Inline code styles */
+  .entry-content code,
+  body#tinymce code,
+  body.mce-content-body code {
+    @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono text-gray-800;
+  }
+
+  /* Preformatted text block styles */
+  .entry-content pre,
+  body#tinymce pre,
+  body.mce-content-body pre {
+    @apply bg-gray-100 p-4 overflow-x-auto mb-4;
+  }
+
+  /* Code inside preformatted blocks */
+  .entry-content pre code,
+  body#tinymce pre code,
+  body.mce-content-body pre code {
+    @apply bg-transparent p-0;
+  }
+}

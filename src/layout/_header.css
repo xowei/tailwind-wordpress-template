@@ -1,0 +1,35 @@
+/* Menu styles file */
+/* This file contains all menu-related styles */
+
+/* Custom component styles */
+@layer components {
+	.site-header {
+		/* Menu behavior: show submenu on hover */
+		.main-menu > li.group > ul.sub-menu,
+		#primary-menu > li.group > ul.sub-menu {
+			@apply lg:hidden;
+		}
+	
+		/* Show submenu when hovering over li with group class */
+		.main-menu > li.group:hover,
+		#primary-menu > li.group:hover {
+			> a {
+				@apply bg-secondary-50 text-primary-700 font-bold;
+			}
+	
+			> ul.sub-menu {
+				@apply lg:block lg:pt-1;
+	
+				a {
+					@apply lg:before:content-["\2022"] lg:before:text-secondary-500 lg:before:mr-2;
+				}
+			}
+		}
+	
+		/* Submenu styles */
+		.main-menu > li.group > ul.sub-menu,
+		#primary-menu > li.group > ul.sub-menu {
+			@apply z-10 lg:w-60 lg:absolute lg:left-0;
+		}
+	}
+}

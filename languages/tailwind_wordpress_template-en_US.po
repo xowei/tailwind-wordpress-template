@@ -1,0 +1,229 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tailwind_wordpress_template\n"
+"POT-Creation-Date: 2026-03-19 08:20+0000\n"
+"PO-Revision-Date: 2026-03-19 08:20+0000\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+
+msgid "%s Comments"
+msgstr "%s Comments"
+
+msgid "1 Comment"
+msgstr "1 Comment"
+
+msgid "After disabling, comment areas will not be shown on frontend, and comment options will be hidden in the backend editor."
+msgstr "After disabling, comment areas will not be shown on frontend, and comment options will be hidden in the backend editor."
+
+msgid "Back to Home"
+msgstr "Back to Home"
+
+msgid "Browse Posts"
+msgstr "Browse Posts"
+
+msgid "Cancel Reply"
+msgstr "Cancel Reply"
+
+msgid "Check this option to disable all comments across the site (frontend display and backend options)."
+msgstr "Check this option to disable all comments across the site (frontend display and backend options)."
+
+msgid "Check to use Classic Editor for posts and pages (disable block editor)."
+msgstr "Check to use Classic Editor for posts and pages (disable block editor)."
+
+msgid "Close Search"
+msgstr "Close Search"
+
+msgid "Comment"
+msgstr "Comment"
+
+msgid "Comments are closed."
+msgstr "Comments are closed."
+
+msgid "Disable Comments"
+msgstr "Disable Comments"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Enter search keywords..."
+msgstr "Enter search keywords..."
+
+msgid "Featured"
+msgstr "Featured"
+
+msgid "Footer Menu"
+msgstr "Footer Menu"
+
+msgid "If you prefer the traditional editing interface, enable this option. It applies to both new and existing posts/pages."
+msgstr "If you prefer the traditional editing interface, enable this option. It applies to both new and existing posts/pages."
+
+msgid "Latest %s Posts"
+msgstr "Latest %s Posts"
+
+msgid "Latest Posts"
+msgstr "Latest Posts"
+
+msgid "Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this account\">Log out?</a>"
+msgstr "Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this account\">Log out?</a>"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Next Page"
+msgstr "Next Page"
+
+msgid "Next Page →"
+msgstr "Next Page →"
+
+msgid "Next Post"
+msgstr "Next Post"
+
+msgid "No content found."
+msgstr "No content found."
+
+msgid "Open Navigation Menu"
+msgstr "Open Navigation Menu"
+
+msgid "Open Search"
+msgstr "Open Search"
+
+msgid "Or you can:"
+msgstr "Or you can:"
+
+msgid "Page Not Found"
+msgstr "Page Not Found"
+
+msgid "Pages:"
+msgstr "Pages:"
+
+msgid "Please enter your comment..."
+msgstr "Please enter your comment..."
+
+msgid "Please enter your email"
+msgstr "Please enter your email"
+
+msgid "Please enter your name"
+msgstr "Please enter your name"
+
+msgid "Please enter your website URL (optional)"
+msgstr "Please enter your website URL (optional)"
+
+msgid "Post Comment"
+msgstr "Post Comment"
+
+msgid "Post Pagination"
+msgstr "Post Pagination"
+
+msgid "Posts"
+msgstr "Posts"
+
+msgid "Previous Page"
+msgstr "Previous Page"
+
+msgid "Previous Post"
+msgstr "Previous Post"
+
+msgid "Primary Menu"
+msgstr "Primary Menu"
+
+msgid "Primary Sidebar"
+msgstr "Primary Sidebar"
+
+msgid "Remove Image"
+msgstr "Remove Image"
+
+msgid "Reply to %s"
+msgstr "Reply to %s"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Select Image"
+msgstr "Select Image"
+
+msgid "Sorry, the page you are looking for does not exist."
+msgstr "Sorry, the page you are looking for does not exist."
+
+msgid "Tags:"
+msgstr "Tags:"
+
+msgid "Try searching:"
+msgstr "Try searching:"
+
+msgid "Use Classic Editor"
+msgstr "Use Classic Editor"
+
+msgid "Use This Image"
+msgstr "Use This Image"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Widget area shown on posts and pages sidebar"
+msgstr "Widget area shown on posts and pages sidebar"
+
+msgid "You can enter footer text here. HTML is supported."
+msgstr "You can enter footer text here. HTML is supported."
+
+msgid "You must <a href=\"%s\">log in</a> to post a comment."
+msgstr "You must <a href=\"%s\">log in</a> to post a comment."
+
+msgid "← Previous Page"
+msgstr "← Previous Page"
+
+msgid "About Us"
+msgstr "About Us"
+
+msgid "All rights reserved."
+msgstr "All rights reserved."
+
+msgid "Found %d result"
+msgstr "Found %d result"
+
+msgid "Found %d results"
+msgstr "Found %d results"
+
+msgid "Go to slide %d"
+msgstr "Go to slide %d"
+
+msgid "Latest News"
+msgstr "Latest News"
+
+msgid "Listen online:"
+msgstr "Listen online:"
+
+msgid "Listen to \"Blessed Moments\" %s edition"
+msgstr "Listen to \"Blessed Moments\" %s edition"
+
+msgid "Listen to Podcast"
+msgstr "Listen to Podcast"
+
+msgid "Loading..."
+msgstr "Loading..."
+
+msgid "More Info"
+msgstr "More Info"
+
+msgid "Next slide"
+msgstr "Next slide"
+
+msgid "No image"
+msgstr "No image"
+
+msgid "Previous slide"
+msgstr "Previous slide"
+
+msgid "Search Results:"
+msgstr "Search Results:"
+
+msgid "Slide %d"
+msgstr "Slide %d"
+
+msgid "Slider indicators"
+msgstr "Slider indicators"
+
+msgid "Support Evangelization"
+msgstr "Support Evangelization"

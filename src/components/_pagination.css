@@ -1,0 +1,17 @@
+/* Use Tailwind components layer */
+@layer components {
+    /* ============================================
+     Pagination container styles
+     ============================================ */
+  .pagination {
+    @apply mt-10;
+  }
+
+  .pagination .nav-links {
+    @apply flex justify-center items-center gap-2;
+  }
+
+  .pagination .page-numbers {
+    @apply block p-1;
+  }
+}

@@ -1,0 +1,13 @@
+/* Content styles file */
+/* This file contains all content-related styles */
+
+/* Custom component styles */
+@layer components {
+  .youtube-player {
+    @apply w-full h-auto;
+
+    iframe {
+      @apply aspect-video w-full h-auto;
+    }
+  }
+}

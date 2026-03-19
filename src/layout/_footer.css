@@ -1,0 +1,23 @@
+/* Footer styles file */
+/* This file contains all footer-related styles */
+
+/* Custom component styles */
+@layer components {
+	.site-footer {
+		.footer-icon {
+			@apply inline-block align-middle w-6 h-6;
+		}
+	
+		a {
+			@apply hover:text-yellow-200 transition-all duration-300;
+		}
+
+		p {
+			@apply flex items-center justify-center flex-wrap leading-none;
+		}
+
+		.footer-external-link a {
+			@apply inline-block px-3 my-1 border-r border-white last:border-r-0;
+		}
+	}
+}

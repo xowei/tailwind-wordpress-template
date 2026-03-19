@@ -1,0 +1,15 @@
+/* Tailwind CSS input file */
+/* This file contains Tailwind core directives */
+
+/* Import external style files (must be before @tailwind) */
+@import './layout';
+@import './components';
+
+/* Load Tailwind base styles */
+@tailwind base;
+
+/* Load Tailwind component styles */
+@tailwind components;
+
+/* Load Tailwind utility classes */
+@tailwind utilities;

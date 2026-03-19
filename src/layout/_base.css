@@ -1,0 +1,22 @@
+/* Base styles file */
+/* This file contains all base-related styles */
+
+/* Custom base layer styles */
+@layer base {
+	/* Set default site-wide font weight to light (font-weight: 300) */
+	body {
+		font-weight: 300;
+	}
+
+	#wpadminbar {
+		@apply fixed;
+	}
+}
+
+/* Custom component layer styles (override Tailwind defaults) */
+@layer components {
+	/* Override Tailwind container: set max width to 1200px at 2xl breakpoint */
+	.container {
+		@apply 2xl:max-w-[1200px];
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"name": "tailwind_wordpress_template",
+	"version": "1.0.0",
+	"description": "傳統 WordPress 主題，使用 Tailwind CSS",
+	"scripts": {
+		"dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
+		"build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify"
+	},
+	"keywords": [
+		"wordpress",
+		"theme",
+		"tailwind"
+	],
+	"author": "xowei.tw",
+	"license": "GPL-2.0-or-later",
+	"devDependencies": {
+		"tailwindcss": "^3.4.0"
+	}
+}

@@ -1,0 +1,29 @@
+/* Slider styles file */
+/* This file contains all slider-related styles */
+
+/* Custom component styles */
+@layer components {
+  /* Slider container styles */
+  .slider-container {
+    @apply cursor-grab;
+  }
+
+  .slider-container:active {
+    @apply cursor-grabbing;
+  }
+
+  /* Slider track styles */
+  .slider-track {
+    @apply will-change-transform;
+  }
+
+  /* Dot indicator styles */
+  .slider-dot {
+    @apply w-3 h-3 transition-all duration-200 bg-gray-300 hover:bg-gray-400;
+  }
+
+  /* Active dot indicator styles */
+  .slider-dot.active {
+    @apply bg-primary-700 hover:bg-primary-700/80;
+  }
+}

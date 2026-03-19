@@ -1,0 +1,229 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tailwind_wordpress_template\n"
+"POT-Creation-Date: 2026-03-19 08:20+0000\n"
+"PO-Revision-Date: 2026-03-19 08:20+0000\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+
+msgid "%s Comments"
+msgstr "%s 則留言"
+
+msgid "1 Comment"
+msgstr "1 則留言"
+
+msgid "After disabling, comment areas will not be shown on frontend, and comment options will be hidden in the backend editor."
+msgstr "關閉後，前台不會顯示留言區域，後台編輯器中也不會顯示留言相關選項。"
+
+msgid "Back to Home"
+msgstr "回到首頁"
+
+msgid "Browse Posts"
+msgstr "瀏覽文章"
+
+msgid "Cancel Reply"
+msgstr "取消回覆"
+
+msgid "Check this option to disable all comments across the site (frontend display and backend options)."
+msgstr "勾選此選項將關閉整個網站的所有留言功能（包括前台顯示和後台選項）"
+
+msgid "Check to use Classic Editor for posts and pages (disable block editor)."
+msgstr "勾選後，編輯文章與頁面時使用 Classic Editor（停用區塊編輯器）"
+
+msgid "Close Search"
+msgstr "關閉搜尋"
+
+msgid "Comment"
+msgstr "留言"
+
+msgid "Comments are closed."
+msgstr "留言功能已關閉。"
+
+msgid "Disable Comments"
+msgstr "是否關閉留言功能"
+
+msgid "Email"
+msgstr "電子郵件"
+
+msgid "Enter search keywords..."
+msgstr "輸入搜尋關鍵字..."
+
+msgid "Featured"
+msgstr "置頂"
+
+msgid "Footer Menu"
+msgstr "頁尾選單"
+
+msgid "If you prefer the traditional editing interface, enable this option. It applies to both new and existing posts/pages."
+msgstr "如果你比較習慣傳統的編輯介面，可以勾選此選項。勾選後，新開與編輯既有文章/頁面都會套用。"
+
+msgid "Latest %s Posts"
+msgstr "最新 %s 文章"
+
+msgid "Latest Posts"
+msgstr "最新文章"
+
+msgid "Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this account\">Log out?</a>"
+msgstr "以 <a href=\"%1$s\">%2$s</a> 身份登入。 <a href=\"%3$s\" title=\"登出此帳號\">登出？</a>"
+
+msgid "Name"
+msgstr "姓名"
+
+msgid "Next Page"
+msgstr "下一頁"
+
+msgid "Next Page →"
+msgstr "下一頁 →"
+
+msgid "Next Post"
+msgstr "下一篇"
+
+msgid "No content found."
+msgstr "找不到任何內容。"
+
+msgid "Open Navigation Menu"
+msgstr "開啟導覽選單"
+
+msgid "Open Search"
+msgstr "開啟搜尋"
+
+msgid "Or you can:"
+msgstr "或者您可以："
+
+msgid "Page Not Found"
+msgstr "頁面不存在"
+
+msgid "Pages:"
+msgstr "頁面："
+
+msgid "Please enter your comment..."
+msgstr "請輸入您的留言..."
+
+msgid "Please enter your email"
+msgstr "請輸入您的電子郵件"
+
+msgid "Please enter your name"
+msgstr "請輸入您的姓名"
+
+msgid "Please enter your website URL (optional)"
+msgstr "請輸入您的網站網址（選填）"
+
+msgid "Post Comment"
+msgstr "發表留言"
+
+msgid "Post Pagination"
+msgstr "文章分頁"
+
+msgid "Posts"
+msgstr "文章"
+
+msgid "Previous Page"
+msgstr "上一頁"
+
+msgid "Previous Post"
+msgstr "上一篇"
+
+msgid "Primary Menu"
+msgstr "主要選單"
+
+msgid "Primary Sidebar"
+msgstr "主要側邊欄"
+
+msgid "Remove Image"
+msgstr "移除圖片"
+
+msgid "Reply to %s"
+msgstr "回覆給 %s"
+
+msgid "Search"
+msgstr "搜尋"
+
+msgid "Select Image"
+msgstr "選擇圖片"
+
+msgid "Sorry, the page you are looking for does not exist."
+msgstr "抱歉，您要尋找的頁面不存在。"
+
+msgid "Tags:"
+msgstr "標籤："
+
+msgid "Try searching:"
+msgstr "請嘗試搜尋："
+
+msgid "Use Classic Editor"
+msgstr "使用 Classic Editor"
+
+msgid "Use This Image"
+msgstr "使用此圖片"
+
+msgid "Website"
+msgstr "網站"
+
+msgid "Widget area shown on posts and pages sidebar"
+msgstr "顯示在文章和頁面側邊的 Widget 區域"
+
+msgid "You can enter footer text here. HTML is supported."
+msgstr "您可以在這裡輸入頁尾要顯示的文字，支援 HTML 格式。"
+
+msgid "You must <a href=\"%s\">log in</a> to post a comment."
+msgstr "您必須 <a href=\"%s\">登入</a> 才能發表留言。"
+
+msgid "← Previous Page"
+msgstr "← 上一頁"
+
+msgid "About Us"
+msgstr "關於我們"
+
+msgid "All rights reserved."
+msgstr "版權所有"
+
+msgid "Found %d result"
+msgstr "找到 %d 個結果"
+
+msgid "Found %d results"
+msgstr "找到 %d 個結果"
+
+msgid "Go to slide %d"
+msgstr "前往第 %d 張"
+
+msgid "Latest News"
+msgstr "最新消息"
+
+msgid "Listen online:"
+msgstr "線上收聽："
+
+msgid "Listen to \"Blessed Moments\" %s edition"
+msgstr "收聽《美好時刻》%s 版"
+
+msgid "Listen to Podcast"
+msgstr "收聽 Podcast"
+
+msgid "Loading..."
+msgstr "載入中..."
+
+msgid "More Info"
+msgstr "更多資訊"
+
+msgid "Next slide"
+msgstr "下一張"
+
+msgid "No image"
+msgstr "無圖片"
+
+msgid "Previous slide"
+msgstr "上一張"
+
+msgid "Search Results:"
+msgstr "搜尋結果："
+
+msgid "Slide %d"
+msgstr "第 %d 張"
+
+msgid "Slider indicators"
+msgstr "滑播指示器"
+
+msgid "Support Evangelization"
+msgstr "支持福傳"
